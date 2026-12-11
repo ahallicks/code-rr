@@ -11,5 +11,5 @@ export const checkA11y = async (
 ): Promise<void> => {
 	const results = await axe(component, axeOptions);
 
-	expect(results).toHaveNoViolations();
+	expect(results.violations).toEqual([]);
 };

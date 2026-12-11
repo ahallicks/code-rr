@@ -21,19 +21,6 @@ const preview: Preview = {
 
 		layout: 'centered',
 
-		options: {
-			storySort: {
-				order: [
-					'00-tokens',
-					'01-atoms',
-					'02-molecules',
-					'03-organisms',
-					'04-layouts',
-					'05-templates',
-				],
-			},
-		},
-
 		viewport: {
 			options: {
 				iPhoneSE: {

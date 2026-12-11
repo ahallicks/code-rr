@@ -3,10 +3,11 @@ import type { UserEvent } from '@testing-library/user-event';
 
 import { cleanup, render, screen } from '@testing-library/react';
 import { userEvent } from '@testing-library/user-event';
-import { checkA11y } from 'tests/test-utils.ts';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 
 import { Footer } from './footer.tsx';
+
+import { checkA11y } from '~~/tests/test-utils.ts';
 
 describe('~/components/02-molecules/footer', () => {
 	afterEach(() => {
