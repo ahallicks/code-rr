@@ -4,11 +4,12 @@ import type { UserEvent } from '@testing-library/user-event';
 import { cleanup, render, screen } from '@testing-library/react';
 import { userEvent } from '@testing-library/user-event';
 import { createRoutesStub } from 'react-router';
-import { checkA11y } from 'tests/test-utils.ts';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 
 import { mockSpellData } from './spell.mock.ts';
 import { Spell } from './spell.tsx';
+
+import { checkA11y } from '~~/tests/test-utils.ts';
 
 describe('~/components/02-molecules/spell', () => {
 	afterEach(() => {

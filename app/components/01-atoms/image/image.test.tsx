@@ -3,11 +3,12 @@ import type { UserEvent } from '@testing-library/user-event';
 
 import { cleanup, render } from '@testing-library/react';
 import { userEvent } from '@testing-library/user-event';
-import { checkA11y } from 'tests/test-utils.ts';
 import { afterEach, describe, test, vi } from 'vitest';
 
 import { mockImageData } from './image.mock.ts';
 import { Image } from './image.tsx';
+
+import { checkA11y } from '~~/tests/test-utils.ts';
 
 describe('~/components/01-atoms/image', () => {
 	afterEach(() => {

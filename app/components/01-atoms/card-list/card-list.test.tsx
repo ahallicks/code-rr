@@ -3,11 +3,12 @@ import type { UserEvent } from '@testing-library/user-event';
 
 import { cleanup, render, screen } from '@testing-library/react';
 import { userEvent } from '@testing-library/user-event';
-import { checkA11y } from 'tests/test-utils.ts';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 
 import { mockCardListData } from './card-list.mock.ts';
 import { CardList } from './card-list.tsx';
+
+import { checkA11y } from '~~/tests/test-utils.ts';
 
 describe('~/components/03-organisms/card-list', () => {
 	afterEach(() => {
@@ -24,10 +25,10 @@ describe('~/components/03-organisms/card-list', () => {
 		setupTest();
 
 		const element = screen.getByText('Component');
-		
+
 		expect(element).toBeTruthy();
 	});
-})
+});
 
 type TestOverrides = {
 	props?: Partial<ICardList>;
@@ -48,7 +49,7 @@ const getDefaultProps = (overrides: Partial<ICardList> = {}): ICardList => ({
 const setupTest = (overrides: TestOverrides = {}): TReturn => {
 	const props = getDefaultProps(overrides.props);
 	const utils = render(
-		<CardList {...props}>{props.children ?? 'Component'}</CardList>
+		<CardList {...props}>{props.children ?? 'Component'}</CardList>,
 	);
 	return {
 		...utils,
